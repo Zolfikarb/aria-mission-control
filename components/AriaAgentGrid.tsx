@@ -8,7 +8,7 @@ interface AgentStatus {
   emoji: string
   status: 'active' | 'idle' | 'working' | 'blocked'
   bandwidth: number // percentage
-  currentTask?: string
+  currentTask?: string | null
   lastSeen: Date
   tokenUsage: number
   sessionCount: number
